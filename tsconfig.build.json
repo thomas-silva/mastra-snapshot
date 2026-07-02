@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "allowImportingTsExtensions": false,
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "noEmit": false,
+    "outDir": "dist",
+    "rootDir": "."
+  },
+  "exclude": [
+    "dist",
+    "node_modules",
+    "src/**/*.test.ts"
+  ],
+  "include": [
+    "index.ts",
+    "src/**/*.ts"
+  ]
+}
